@@ -1,0 +1,4 @@
+This file ensures the `public` directory is visible in file explorers.
+Feel free to replace or remove it after adding your own assets.
+
+
